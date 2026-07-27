@@ -1,6 +1,6 @@
 # Desk Buddy OS
 
-Desk Buddy OS is an open-source ESP32 desktop companion inspired by cassette futurism and cyberpunk technology.
+An open-source ESP32 desk companion featuring Wi-Fi, NTP clock, temperature monitoring, and a modular UI.
 
 ## Features
 - 🕒 Wi-Fi clock (NTP)
